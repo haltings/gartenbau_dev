@@ -1,0 +1,779 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <title>Gartenbau & Landschaftsbau Leon Ternes Berlin</title>
+	<link rel="canonical" href="https://haltings.github.io/gartenbau">
+	<meta name="description" content="Gartenbau und Landschaftsbau in Berlin und Brandenburg. Wege, Terrassen, Einfahrten, Stellflächen, Treppen und Rampen, Mauern, Zäune, Palisaden, Randeinfassungen, Fundamente, Sonderwünsche">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<meta property="og:title" content="Gartenbau & Landschaftsbau Leon Ternes Berlin">
+  <meta property="og:description" content="Gartenbau und Landschaftsbau in Berlin und Brandenburg. Wege, Terrassen, Einfahrten, Stellflächen, Treppen und Rampen, Mauern, Zäune, Palisaden, Randeinfassungen, Fundamente, Sonderwünsche">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="de_DE">
+  <meta name="keywords" content="Gartenbau und Landschaftsbau in Berlin und Brandenburg. Wege, Terrassen, Einfahrten, Stellflächen, Treppen und Rampen, Mauern, Zäune, Palisaden, Randeinfassungen, Fundamente, Sonderwünsche">
+  <meta name="robots" content="index, follow">
+  <meta name="author" content="Garten und Landschaftsbau Leon Ternes Berlin">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "Garten und Landschaftsbau Leon Ternes Berlin",
+    "description": "Gartenbau und Landschaftsbau Leon Ternes Berlin",
+    "url": "https://www.ternes-gartenbau.de",
+    "telephone": "+49 157 57304789",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Berlin",
+      "addressRegion": "Berlin",
+      "postalCode": "13156",
+      "addressCountry": "DE"
+    },
+    "areaServed": ["Berlin", "Berlin"],
+    "serviceType": ["Gartenbau", "Gartengestaltung", "Landschaftsbau", "Treppen"],
+    "priceRange": "€€"
+  }
+  </script>
+
+  <style>
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      line-height: 1.6;
+      color: #163215;
+      background: linear-gradient(180deg, #d9f0d3 0%, #f4f9f2 40%, #e1f2de 100%);
+    }
+
+    a { color: inherit; text-decoration: none; }
+    img { max-width: 100%; display: block; }
+
+    header {
+      background: rgba(27, 87, 33, 0.95);
+      color: #f6fff4;
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+    }
+
+    .header-inner {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 0.6rem 1rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+    }
+
+    .logo-title {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+    }
+
+    .logo-circle {
+      width: 42px;
+      height: 42px;
+      border-radius: 50%;
+      border: 2px solid #f6fff4;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 700;
+      font-size: 1.1rem;
+    }
+
+    .site-title {
+      font-size: 1.1rem;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      font-size: 0.95rem;
+    }
+
+    nav a {
+      padding: 0.3rem 0.7rem;
+      border-radius: 999px;
+      transition: background 0.2s ease, color 0.2s ease;
+    }
+
+    nav a:hover {
+      background: #f6fff4;
+      color: #1b5721;
+    }
+
+    main {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 1.5rem 1rem 3rem;
+    }
+
+    section {
+      padding: 2.5rem 0;
+      border-bottom: 1px solid rgba(35, 94, 43, 0.16);
+    }
+
+    section:last-of-type {
+      border-bottom: none;
+    }
+
+    .section-title {
+      font-size: 1.7rem;
+      margin-bottom: 1rem;
+      color: #234f26;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+    }
+
+    #start {
+      position: relative;
+      border-radius: 18px;
+      overflow: hidden;
+      margin-top: 1rem;
+    }
+
+    #start::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background-image: url("images/garten-01.jpg");
+      background-size: cover;
+      background-position: center;
+      filter: brightness(0.75) saturate(1.1);
+      transform: scale(1.02);
+      z-index: -2;
+    }
+
+    #start::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(90deg, rgba(0,0,0,0.5) 0%, rgba(0,0,0,0.25) 45%, rgba(0,0,0,0.4) 100%);
+      z-index: -1;
+    }
+
+    .hero-inner { padding: 2cm; }
+
+    .intro {
+      display: grid;
+      grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
+      gap: 2rem;
+      align-items: center;
+      color: #f6fff4;
+    }
+
+    .intro p { margin-bottom: 0.9rem; }
+
+    .pill {
+      display: inline-block;
+      padding: 0.25rem 0.75rem;
+      border-radius: 999px;
+      background: rgba(255,255,255,0.14);
+      color: #f6fff4;
+      font-size: 0.85rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      margin-bottom: 0.7rem;
+    }
+
+    #start .section-title { color: #f6fff4; }
+
+		.hero-card {
+  background: rgba(255,255,255,0.86);
+  border-radius: 12px;
+  box-shadow: 0 10px 24px rgba(0,0,0,0.25);
+  padding: 1rem;
+  color: #214021;
+  display: flex;
+  flex-direction: column; /* stack image on top of text */
+  align-items: center;
+}
+
+.hero-image {
+  width: 100%; /* make image full width of card */
+  border-radius: 12px;
+  object-fit: cover; /* maintain aspect ratio */
+  max-height: 200px; /* optional, restrict height */
+  margin-bottom: 1rem; /* spacing between image and text */
+}
+
+.hero-placeholder {
+  background: linear-gradient(135deg, #749f7a, #a2b89f);
+  border-radius: 10px;
+  height: auto; /* remove fixed height to fit text */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #f6fff4;
+  font-weight: 600;
+  font-size: 1.2rem;
+  text-align: center;
+  padding: 1rem;
+}
+
+    .two-columns {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 2rem;
+    }
+
+    ul.checklist { list-style: none; }
+
+    ul.checklist li {
+      margin-bottom: 0.5rem;
+      padding-left: 1.4rem;
+      position: relative;
+    }
+
+    ul.checklist li::before {
+      content: "✓";
+      position: absolute;
+      left: 0;
+      top: 0;
+      color: #2b7a35;
+      font-weight: 700;
+    }
+
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 1rem;
+    }
+
+    .gallery-item {
+      border-radius: 10px;
+      overflow: hidden;
+      background: rgba(255,255,255,0.6);
+      box-shadow: 0 4px 12px rgba(0,0,0,0.12);
+      position: relative;
+      cursor: pointer;
+    }
+
+    .gallery-item-inner { position: relative; overflow: hidden; }
+
+    .gallery-item img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+      transform: scale(1.02);
+      transition: transform 0.4s ease, filter 0.4s ease, opacity 0.4s ease;
+      filter: saturate(1.1);
+    }
+
+    .gallery-item:hover img {
+      transform: scale(1.07);
+      filter: saturate(1.25);
+    }
+
+    .gallery-caption {
+      padding: 0.6rem 0.8rem 0.7rem;
+      font-size: 0.9rem;
+      color: #27552b;
+      background: rgba(255,255,255,0.92);
+    }
+
+    .lazy {
+      opacity: 0;
+      filter: blur(6px);
+    }
+
+    .lazy.loaded {
+      opacity: 1;
+      filter: blur(0);
+    }
+
+    .contact-box, .impressum-box {
+      background: rgba(255,255,255,0.86);
+      border-radius: 12px;
+      padding: 1.5rem;
+      box-shadow: 0 10px 24px rgba(0,0,0,0.15);
+    }
+
+    .contact-line { margin-bottom: 0.4rem; }
+    .contact-label { font-weight: 600; }
+
+    footer {
+      text-align: center;
+      font-size: 0.85rem;
+      color: #234f26;
+      padding: 1.6rem 1rem 2rem;
+      background: rgba(27, 87, 33, 0.12);
+    }
+
+    .lightbox-overlay {
+      position: fixed;
+      inset: 0;
+      background: rgba(0,0,0,0.85);
+      display: flex;
+      flex-direction: row;
+      align-items: center;
+      justify-content: center;
+      gap: 2rem;
+      z-index: 1000;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.25s ease;
+    }
+
+    .lightbox-overlay.active {
+      opacity: 1;
+      pointer-events: auto;
+    }
+
+    .lightbox-image-wrapper {
+      max-width: 80vw;
+      max-height: 90vh;
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .lightbox-image-wrapper img {
+      max-width: 100%;
+      max-height: 100%;
+      display: block;
+      border-radius: 8px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+    }
+
+    .lightbox-close {
+      position: absolute;
+      top: -2.5rem;
+      right: 0;
+      background: rgba(255,255,255,0.9);
+      border-radius: 999px;
+      border: none;
+      padding: 0.3rem 0.8rem;
+      cursor: pointer;
+      font-size: 0.9rem;
+      font-weight: 600;
+      transition: background 0.2s ease;
+      z-index: 1003;
+    }
+
+    .lightbox-close:hover { background: rgba(255,255,255,1); }
+
+    .lightbox-nav-button {
+      background: rgba(255,255,255,0.85);
+      border: none;
+      border-radius: 50%;
+      width: 80px;
+      height: 80px;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 4rem;
+      line-height: 1;
+      font-weight: 300;
+      color: #1b5721;
+      transition: background 0.2s ease, transform 0.2s ease;
+      z-index: 1002;
+      flex-shrink: 0;
+    }
+
+    .lightbox-nav-button:hover:not(:disabled) {
+      background: rgba(255,255,255,1);
+      transform: scale(1.1);
+    }
+
+    .lightbox-nav-button:disabled {
+      opacity: 0.2;
+      cursor: not-allowed;
+    }
+
+    .lightbox-nav-button:disabled:hover { transform: none; }
+
+    .lightbox-counter {
+      position: absolute;
+      bottom: -2.5rem;
+      left: 50%;
+      transform: translateX(-50%);
+      background: rgba(255,255,255,0.9);
+      padding: 0.4rem 0.8rem;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: #1b5721;
+      z-index: 1002;
+    }
+
+    @media (max-width: 720px) {
+      .header-inner { flex-direction: column; align-items: flex-start; }
+      nav ul { justify-content: flex-start; }
+      .hero-inner { padding: 1.5rem; }
+      .intro { grid-template-columns: minmax(0, 1fr); }
+      #start { margin-top: 0.5rem; border-radius: 0; }
+      .hero-placeholder { height: 180px; }
+      .lightbox-overlay { gap: 1rem; }
+      .lightbox-image-wrapper { max-width: 96vw; max-height: 80vh; }
+      .lightbox-nav-button { width: 60px; height: 60px; font-size: 2.5rem; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="header-inner">
+    <div class="logo-title">
+      <div class="logo-circle">LT</div>
+      <div class="site-title">Garten & Landschaftsbau</div>
+    </div>
+    <nav>
+      <ul>
+        <li><a href="#start">Start</a></li>
+        <li><a href="#angebot">Angebot</a></li>
+        <li><a href="#galerie">Galerie</a></li>
+        <li><a href="#kontakt">Kontakt</a></li>
+        <li><a href="#impressum">Impressum</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section id="start">
+    <div class="hero-inner">
+      <div class="intro">
+        <div>
+          <div class="pill">Planung & Ausführung</div>
+          <h1 class="section-title">Garten & Landschaftsbau <br/>Leon Ternes</h1>
+          <p>Willkommen auf meiner Website.</p>
+          <p>Ich bin seit 2020 gelernter Gärtner im Garten- und Landschaftsbau und führe seit 2025 ein kleines Gartenbauunternehmen mit Sitz in Berlin-Pankow.</p>
+          <p>Gerne nehme ich Aufträge im Berliner Stadtgebiet und im nördlichen Berliner Umland an.</p>
+        </div>
+
+	<div class="hero-card">
+  <img src="images/hero-01.jpg" alt="Hero Image" class="hero-image" />
+  <div class="hero-placeholder">
+    Melden Sie sich gerne telefonisch mit ihrem Anliegen für eine unverbindliche Beratung.<br/>
+    Tel. 0157 57304789
+  </div>
+</div>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="angebot">
+    <h2 class="section-title">Mein Angebot</h2>
+    <div class="two-columns">
+      <div>
+        <p>Gestalten Sie Ihren Garten und Ihr Grundstück mit zweckmäßigen und harmonisch eingepassten baulichen Elementen.</p>
+        <ul class="checklist">
+          <li>Wege</li>
+          <li>Terrassen</li>
+          <li>Einfahrten</li>
+          <li>Stellflächen</li>
+          <li>Treppen und Rampen</li>
+          <li>Mauern</li>
+          <li>Zäune</li>
+          <li>Palisaden</li>
+          <li>Randeinfassungen</li>
+          <li>Fundamente</li>
+          <li>individuelle Sonderwünsche</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="galerie">
+    <h2 class="section-title">Galerie</h2>
+    <p style="margin-bottom:1.3rem;">Bilder von Baustellen und fertigen Bauausführungen</p>
+
+    <div class="gallery-grid">
+
+      <figure class="gallery-item">
+        <div class="gallery-item-inner">
+          <img class="lazy" data-full="images/garten-21.jpg" data-src="images/garten-21.jpg" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='400' height='300'%3E%3Crect width='400' height='300' fill='%23d0e7c5'/%3E%3C/svg%3E" alt="Beispiel 21">
+        </div>
+        <figcaption class="gallery-caption">Leon Ternes</figcaption>
+      </figure>
+
+      <figure class="gallery-item">
+        <div class="gallery-item-inner">
+          <img class="lazy" data-full="images/garten-19.jpg" data-src="images/garten-19.jpg" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='400' height='300'%3E%3Crect width='400' height='300' fill='%23d0e7c5'/%3E%3C/svg%3E" alt="Beispiel 19">
+        </div>
+        <figcaption class="gallery-caption">Bau eines Gehweges</figcaption>
+      </figure>
+
+      <figure class="gallery-item">
+        <div class="gallery-item-inner">
+          <img class="lazy" data-full="images/garten-20.jpg" data-src="images/garten-20.jpg" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='400' height='300'%3E%3Crect width='400' height='300' fill='%23d0e7c5'/%3E%3C/svg%3E" alt="Beispiel 20">
+        </div>
+        <figcaption class="gallery-caption">Gehweg</figcaption>
+      </figure>
+
+      <figure class="gallery-item">
+        <div class="gallery-item-inner">
+          <img class="lazy" data-full="images/garten-07.jpg" data-src="images/garten-07.jpg" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='400' height='300'%3E%3Crect width='400' height='300' fill='%2387ad84'/%3E%3C/svg%3E" alt="Beispiel 7">
+        </div>
+        <figcaption class="gallery-caption">Bau einer Treppe</figcaption>
+      </figure>
+
+
+      <figure class="gallery-item">
+        <div class="gallery-item-inner">
+          <img class="lazy" data-full="images/garten-01.jpg" data-src="images/garten-01.jpg" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='400' height='300'%3E%3Crect width='400' height='300' fill='%23d0e7c5'/%3E%3C/svg%3E" alt="Beispiel 1">
+        </div>
+        <figcaption class="gallery-caption">Freitreppe zwischen Gartenplateaus</figcaption>
+      </figure>
+
+      <figure class="gallery-item">
+        <div class="gallery-item-inner">
+          <img class="lazy" data-full="images/garten-02.jpg" data-src="images/garten-02.jpg" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='400' height='300'%3E%3Crect width='400' height='300' fill='%23c2ddba'/%3E%3C/svg%3E" alt="Beispiel 2">
+        </div>
+        <figcaption class="gallery-caption">Bau einer Zuwegung</figcaption>
+      </figure>
+      <figure class="gallery-item">
+        <div class="gallery-item-inner">
+          <img class="lazy" data-full="images/garten-03.jpg" data-src="images/garten-03.jpg" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='400' height='300'%3E%3Crect width='400' height='300' fill='%23b5d3b0'/%3E%3C/svg%3E" alt="Beispiel 3">
+        </div>
+        <figcaption class="gallery-caption">Abbruch einer Asphaltfläche</figcaption>
+      </figure>
+      <figure class="gallery-item">
+        <div class="gallery-item-inner">
+          <img class="lazy" data-full="images/garten-04.jpg" data-src="images/garten-04.jpg" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='400' height='300'%3E%3Crect width='400' height='300' fill='%23a4c89f'/%3E%3C/svg%3E" alt="Beispiel 4">
+        </div>
+        <figcaption class="gallery-caption">Vorbereitung einer Einfassung</figcaption>
+      </figure>
+      <figure class="gallery-item">
+        <div class="gallery-item-inner">
+          <img class="lazy" data-full="images/garten-05.jpg" data-src="images/garten-05.jpg" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='400' height='300'%3E%3Crect width='400' height='300' fill='%239bbf96'/%3E%3C/svg%3E" alt="Beispiel 5">
+        </div>
+        <figcaption class="gallery-caption">Gartenterasse</figcaption>
+      </figure>
+      <figure class="gallery-item">
+        <div class="gallery-item-inner">
+          <img class="lazy" data-full="images/garten-06.jpg" data-src="images/garten-06.jpg" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='400' height='300'%3E%3Crect width='400' height='300' fill='%2391b68d'/%3E%3C/svg%3E" alt="Beispiel 6">
+        </div>
+        <figcaption class="gallery-caption">Erdaushub</figcaption>
+      </figure>
+
+      <figure class="gallery-item">
+        <div class="gallery-item-inner">
+          <img class="lazy" data-full="images/garten-08.jpg" data-src="images/garten-08.jpg" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='400' height='300'%3E%3Crect width='400' height='300' fill='%237ea47c'/%3E%3C/svg%3E" alt="Beispiel 8">
+        </div>
+        <figcaption class="gallery-caption">Bau einer Einfassung</figcaption>
+      </figure>
+      <figure class="gallery-item">
+        <div class="gallery-item-inner">
+          <img class="lazy" data-full="images/garten-09.jpg" data-src="images/garten-09.jpg" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='400' height='300'%3E%3Crect width='400' height='300' fill='%23749b73'/%3E%3C/svg%3E" alt="Beispiel 9">
+        </div>
+        <figcaption class="gallery-caption">Bau einer Kreisfläche</figcaption>
+      </figure>
+      <figure class="gallery-item">
+        <div class="gallery-item-inner">
+          <img class="lazy" data-full="images/garten-10.jpg" data-src="images/garten-10.jpg" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='400' height='300'%3E%3Crect width='400' height='300' fill='%236b926a'/%3E%3C/svg%3E" alt="Beispiel 10">
+        </div>
+        <figcaption class="gallery-caption">Feinplanum einer Kreisfläche</figcaption>
+      </figure>
+      <figure class="gallery-item">
+        <div class="gallery-item-inner">
+          <img class="lazy" data-full="images/garten-11.jpg" data-src="images/garten-11.jpg" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='400' height='300'%3E%3Crect width='400' height='300' fill='%23648a64'/%3E%3C/svg%3E" alt="Beispiel 11">
+        </div>
+        <figcaption class="gallery-caption">Kreisfläche</figcaption>
+      </figure>
+      <figure class="gallery-item">
+        <div class="gallery-item-inner">
+          <img class="lazy" data-full="images/garten-12.jpg" data-src="images/garten-12.jpg" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='400' height='300'%3E%3Crect width='400' height='300' fill='%235c825d'/%3E%3C/svg%3E" alt="Beispiel 12">
+        </div>
+        <figcaption class="gallery-caption">Stellfläche am Carport</figcaption>
+      </figure>
+      <figure class="gallery-item">
+        <div class="gallery-item-inner">
+          <img class="lazy" data-full="images/garten-13.jpg" data-src="images/garten-13.jpg" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='400' height='300'%3E%3Crect width='400' height='300' fill='%23557956'/%3E%3C/svg%3E" alt="Beispiel 13">
+        </div>
+        <figcaption class="gallery-caption">Stellfläche</figcaption>
+      </figure>
+
+      <figure class="gallery-item">
+        <div class="gallery-item-inner">
+          <img class="lazy" data-full="images/garten-15.jpg" data-src="images/garten-15.jpg" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='400' height='300'%3E%3Crect width='400' height='300' fill='%23446948'/%3E%3C/svg%3E" alt="Beispiel 15">
+        </div>
+        <figcaption class="gallery-caption">Terrasse</figcaption>
+      </figure>
+
+      <figure class="gallery-item">
+        <div class="gallery-item-inner">
+          <img class="lazy" data-full="images/garten-18.jpg" data-src="images/garten-18.jpg" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='400' height='300'%3E%3Crect width='400' height='300' fill='%23446948'/%3E%3C/svg%3E" alt="Beispiel 18">
+        </div>
+        <figcaption class="gallery-caption">Terrasse mit Blick ins Grüne</figcaption>
+      </figure>
+
+      <figure class="gallery-item">
+        <div class="gallery-item-inner">
+          <img class="lazy" data-full="images/garten-14.jpg" data-src="images/garten-14.jpg" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='400' height='300'%3E%3Crect width='400' height='300' fill='%234d714f'/%3E%3C/svg%3E" alt="Beispiel 14">
+        </div>
+        <figcaption class="gallery-caption">Individuelle Gestaltung</figcaption>
+      </figure>
+
+    </div>
+  </section>
+
+  <section id="kontakt">
+    <h2 class="section-title">Kontakt</h2>
+    <div class="contact-box">
+      <p class="contact-line"><span class="contact-label">Firma:</span> Garten & Landschaftsbau Leon Ternes</p>
+      <p class="contact-line"><span class="contact-label">Ort:</span> 13156 Berlin </p>
+      <p class="contact-line"><span class="contact-label">Telefon:</span> 0157 57304789</p>
+      <p class="contact-line"><span class="contact-label">E-Mail:</span> leon.ternes.info@mail.de</p>
+    </div>
+  </section>
+
+  <section id="impressum">
+    <h2 class="section-title">Impressum</h2>
+    <div class="impressum-box">
+      <p><strong>Angaben gemäß § 5 TMG</strong></p>
+      <p style="margin-top:0.5rem;">
+        Leon Ternes<br>
+        Blankenburger Str. 20A<br>
+        13156 Berlin
+      </p>
+      <p style="margin-top:0.5rem;">
+        Telefon: 0157 57304789<br>
+        E-Mail: leon.ternes.info@mail.de
+      </p>
+      <p style="margin-top:0.8rem; font-size:0.9rem;">
+        Verantwortlich für den Inhalt dieser Seite sind die oben genannten Kontaktdaten. 
+      </p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  © <span id="year"></span> Garten & Landschaftsbau Leon Ternes
+</footer>
+
+<div class="lightbox-overlay" id="lightbox">
+  <button class="lightbox-nav-button lightbox-prev" type="button" id="lightboxPrev">&#8249;</button>
+  <div class="lightbox-image-wrapper">
+    <button class="lightbox-close" type="button" id="lightboxClose">Schließen</button>
+    <img src="" alt="Galerie Bild in voller Größe" id="lightboxImage">
+    <div class="lightbox-counter">
+      <span id="lightboxCounter">1 / 18</span>
+    </div>
+  </div>
+  <button class="lightbox-nav-button lightbox-next" type="button" id="lightboxNext">&#8250;</button>
+</div>
+
+<script>
+  document.getElementById("year").textContent = new Date().getFullYear();
+
+  var galleryImages = [];
+  var currentIndex = 0;
+
+  (function () {
+    var lazyImages = [].slice.call(document.querySelectorAll("img.lazy"));
+    if ("IntersectionObserver" in window) {
+      var observer = new IntersectionObserver(function (entries, obs) {
+        entries.forEach(function (entry) {
+          if (entry.isIntersecting) {
+            var img = entry.target;
+            var src = img.getAttribute("data-src");
+            if (src) {
+              img.src = src;
+              img.onload = function () {
+                img.classList.add("loaded");
+              };
+              img.removeAttribute("data-src");
+            }
+            obs.unobserve(img);
+          }
+        });
+      }, { rootMargin: "0px 0px 150px 0px" });
+      lazyImages.forEach(function (img) { observer.observe(img); });
+    } else {
+      lazyImages.forEach(function (img) {
+        var src = img.getAttribute("data-src");
+        if (src) {
+          img.src = src;
+          img.onload = function () { img.classList.add("loaded"); };
+          img.removeAttribute("data-src");
+        }
+      });
+    }
+  })();
+
+  (function () {
+    var lightbox = document.getElementById("lightbox");
+    var lightboxImage = document.getElementById("lightboxImage");
+    var lightboxClose = document.getElementById("lightboxClose");
+    var lightboxPrev = document.getElementById("lightboxPrev");
+    var lightboxNext = document.getElementById("lightboxNext");
+    var lightboxCounter = document.getElementById("lightboxCounter");
+    
+    galleryImages = [].slice.call(document.querySelectorAll(".gallery-item img"));
+
+    function updateLightboxImage(index) {
+      if (index >= 0 && index < galleryImages.length) {
+        currentIndex = index;
+        var img = galleryImages[index];
+        var fullSrc = img.getAttribute("data-full") || img.src;
+        lightboxImage.src = fullSrc;
+        lightboxCounter.textContent = (currentIndex + 1) + " / " + galleryImages.length;
+        lightboxPrev.disabled = currentIndex === 0;
+        lightboxNext.disabled = currentIndex === galleryImages.length - 1;
+      }
+    }
+
+    galleryImages.forEach(function (img, index) {
+      img.addEventListener("click", function () {
+        updateLightboxImage(index);
+        lightbox.classList.add("active");
+      });
+    });
+
+    lightboxPrev.addEventListener("click", function (e) {
+      e.stopPropagation();
+      if (currentIndex > 0) {
+        updateLightboxImage(currentIndex - 1);
+      }
+    });
+
+    lightboxNext.addEventListener("click", function (e) {
+      e.stopPropagation();
+      if (currentIndex < galleryImages.length - 1) {
+        updateLightboxImage(currentIndex + 1);
+      }
+    });
+
+    function closeLightbox() {
+      lightbox.classList.remove("active");
+      lightboxImage.src = "";
+    }
+
+    lightboxClose.addEventListener("click", closeLightbox);
+    lightbox.addEventListener("click", function (e) {
+      if (e.target === lightbox) closeLightbox();
+    });
+    
+    document.addEventListener("keydown", function (e) {
+      if (lightbox.classList.contains("active")) {
+        if (e.key === "Escape") {
+          closeLightbox();
+        } else if (e.key === "ArrowLeft" && currentIndex > 0) {
+          updateLightboxImage(currentIndex - 1);
+        } else if (e.key === "ArrowRight" && currentIndex < galleryImages.length - 1) {
+          updateLightboxImage(currentIndex + 1);
+        }
+      }
+    });
+  })();
+</script>
+
+</body>
+</html>
